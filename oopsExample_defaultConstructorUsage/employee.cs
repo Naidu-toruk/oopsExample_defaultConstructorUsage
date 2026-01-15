@@ -19,9 +19,9 @@ namespace oopsExample_defaultConstructorUsage
          */
         public employee()//default constructor or parameterless constructor. or userdefined default constructor
         {
-            eno = 123;
-            ename = "rama";
-            esal = 1000;
+            eno = 123;//assign some deafult value
+            ename = "rama";//assign some deafult value
+            esal = 1000;//assign some deafult value
         }
         public void displayempinfo()
         {
